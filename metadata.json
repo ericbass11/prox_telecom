@@ -1,0 +1,7 @@
+{
+  "name": "PROX Telecom - Landing Page",
+  "description": "Uma landing page moderna para a PROX Telecom, provedora de internet em Jaíba e Verdelândia, com foco em conexão humana e velocidade real.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
